@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رادار مروان للألعاب المجانية</title>
+    <style>
+        :root {
+            --primary: #00d2ff;
+            --secondary: #3a7bd5;
+            --bg: #050b14;
+            --card-bg: #101926;
+            --text: #e0e0e0;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        /* هيدر احترافي مع أنيميشن */
+        header {
+            background: linear-gradient(135deg, #101926 0%, #050b14 100%);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 2px solid var(--primary);
+            box-shadow: 0 5px 20px rgba(0, 210, 255, 0.2);
+        }
+
+        h1 {
+            font-size: 3em;
+            margin: 0;
+            background: linear-gradient(to right, #00d2ff, #3a7bd5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .live-indicator {
+            display: inline-block;
+            padding: 5px 15px;
+            background: rgba(255, 0, 0, 0.2);
+            color: #ff4b2b;
+            border: 1px solid #ff4b2b;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin-top: 10px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+
+        /* شبكة الألعاب */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        /* تصميم الكارت */
+        .game-card {
+            background: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            position: relative;
+        }
+
+        .game-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 30px rgba(0, 210, 255, 0.15);
+        }
+
+        .game-img {
+            width: 100%;
+            height: 180px;
+            background: #1c293a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4em;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .platform {
+            font-size: 0.7em;
+            text-transform: uppercase;
+            color: var(--primary);
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .game-title {
+            font-size: 1.4em;
+            margin: 10px 0;
+            color: #fff;
+        }
+
+        .price-tag {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .old-price { text-decoration: line-through; color: #888; }
+        .new-price { color: #00ff88; font-weight: bold; font-size: 1.2em; }
+
+        .get-btn {
+            display: block;
+            text-align: center;
+            background: linear-gradient(to right, #00d2ff, #3a7bd5);
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .get-btn:hover {
+            filter: brightness(1.2);
+            letter-spacing: 1px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #555;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MARWAN GAMES RADAR</h1>
+        <div class="live-indicator">تحديث تلقائي مفعّل ● LIVE</div>
+        <p style="color: #888;">اقتنص أفضل الألعاب المدفوعة مجاناً قبل انتهاء العرض</p>
+    </header>
+
+    <div class="container">
+        <div class="game-card">
+            <div class="game-img">🎮</div>
+            <div class="card-content">
+                <span class="platform">Epic Games Store</span>
+                <div class="game-title">لعبة الأسبوع المجانية</div>
+                <div class="price-tag">
+                    <span class="old-price">$19.99</span>
+                    <span class="new-price">FREE</span>
+                </div>
+                <a href="https://www.epicgames.com/store/free-games" target="_blank" class="get-btn">احصل عليها الآن</a>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <div class="game-img">🕹️</div>
+            <div class="card-content">
+                <span class="platform">Steam</span>
+                <div class="game-title">عروض عطلة نهاية الأسبوع</div>
+                <div class="price-tag">
+                    <span class="old-price">$29.99</span>
+                    <span class="new-price">FREE</span>
+                </div>
+                <a href="https://store.steampowered.com/search/?maxprice=free&specials=1" target="_blank" class="get-btn">انتقل للمتجر</a>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <div class="game-img">⚡</div>
+            <div class="card-content">
+                <span class="platform">Prime Gaming</span>
+                <div class="game-title">ألعاب مشتركي برايم</div>
+                <div class="price-tag">
+                    <span class="old-price">$14.99</span>
+                    <span class="new-price">FREE</span>
+                </div>
+                <a href="https://gaming.amazon.com/home" target="_blank" class="get-btn">تفقد الحساب</a>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <div class="game-img">🔥</div>
+            <div class="card-content">
+                <span class="platform">Indie Gala</span>
+                <div class="game-title">ألعاب مستقلة مجانية</div>
+                <div class="price-tag">
+                    <span class="new-price">FREE TO KEEP</span>
+                </div>
+                <a href="https://freebies.indiegala.com/" target="_blank" class="get-btn">عرض اللعبة</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        تصميم وبرمجة مروان أحمد &copy; 2026 <br>
+        استخدم متصفح Chrome لأفضل تجربة
+    </footer>
+
+</body>
+</html>
